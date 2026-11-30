@@ -1,0 +1,4 @@
+raw_valid,conflict_groups_removed,after_within_source_exact_dedup,similar_pairs,cross_source_similar_pairs,groups,largest_group,mixed_label_groups,cross_source_groups,threshold,group_seconds,task_seconds
+10553,41,8886,6282,16,7989,83,24,2,0.9,8.811205199919641,
+10553,41,8886,8663,17,7856,149,28,3,0.85,8.86654890049249,10.819687199778855
+10553,41,8886,3543,12,8157,47,27,1,0.95,8.835671400651336,10.864305900409818

@@ -1,0 +1,13 @@
+{
+  "raw_valid": 10553,
+  "conflict_groups_removed": 41,
+  "after_within_source_exact_dedup": 8886,
+  "similar_pairs": 6282,
+  "cross_source_similar_pairs": 16,
+  "groups": 7989,
+  "largest_group": 83,
+  "mixed_label_groups": 24,
+  "cross_source_groups": 2,
+  "threshold": 0.9,
+  "group_seconds": 8.811205199919641
+}

@@ -1,0 +1,91 @@
+{
+  "signature": {
+    "config": {
+      "seed": 42,
+      "outer_folds": 5,
+      "stack_folds": 5,
+      "branch_tuning_folds": 3,
+      "similarity_threshold": 0.9,
+      "audit_thresholds": [
+        0.85,
+        0.95
+      ],
+      "training_workers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "training_repeats": 2,
+      "inference_repeats": 3,
+      "single_message_samples": 50,
+      "bootstrap_repeats": 1000,
+      "group_permutation_repeats": 10000,
+      "threshold_fpr_targets": [
+        0.01,
+        0.02,
+        0.05
+      ],
+      "false_positive_costs": [
+        1,
+        5,
+        10
+      ],
+      "branch_C": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "branch_class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "files": {
+      "ExAIS_SMS_SPAM_DATA.csv": "74959bd9aeaa50de8f76fc12a0963162bdcf6245903950ac59f1df991965ebf6",
+      "spam.csv": "440e6ea9fa825578abfdd7b7932ef8393d72ef86c0c33f64676705ce40b1dfc2"
+    },
+    "source": {
+      "draw_architecture.py": "93265773bb72d26ea3345988b92344634ecc1775e2aaa825a93dc2016990e203",
+      "experiment.py": "aed206d7343d6b6944d8e130cbb535e26dac30e6aad107bb10134923cb51d86d",
+      "launch.py": "0e3a158dbfce74978a97dfe83ce6d1af913f7bc9bc37dbe765246408a45d9ed2",
+      "pilot_reference.py": "c4b07e5d89fceecf0174ceb1b0566ddad232c2264b7f985c8a8646bf1a1778b0",
+      "r3.py": "eca4402396b0e48fa9e29cbcdf477dcdcbbe31c4be3a5cb931dff9053c3d7ce0",
+      "raw_features.py": "68f7136b1f6a540c43f9467ba2d69a707d14c0abbafa85cdcbd74cfa64b2c446",
+      "report.py": "7852f005390d7a31b7ec90ac5edf0238131293b9d1516534826f369d73409247"
+    },
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": null,
+      "scipy": "1.16.3",
+      "scikit-learn": "1.9.0",
+      "imbalanced-learn": "0.14.2",
+      "spacy": "3.8.11",
+      "networkx": "3.6",
+      "nltk": "3.9.2",
+      "joblib": "1.5.2",
+      "matplotlib": "3.10.7",
+      "threadpoolctl": "3.6.0",
+      "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+      "psutil": "7.2.2",
+      "spacy_model": "3.8.0"
+    },
+    "workers": 4,
+    "fresh": false,
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 94 Stepping 3, GenuineIntel",
+    "logical_cores": 8,
+    "physical_cores": 4,
+    "memory_bytes": 68593217536,
+    "smoke": false,
+    "optional_cache_sha256": "57a27b03052d0a6ac825c71bdc0177a184b4c92b17ba4767a7bb25c0dc820286",
+    "optional_cache_provenance_sha256": "8368b7a38dbbb8f902a58e19aa387b8c7b5191fd0d1cecf2d07f042930b52faf"
+  },
+  "scope": "Retrospective evaluation of a fixed architecture selected after exploratory analyses on these corpora; not a new untouched test. Outer group CV with nested branch tuning and five-fold OOF stacking; no selection on the outer folds in this run.",
+  "metrics": "Spam-class F1; AUPRC is average precision. Sparse SVM scores are sigmoid-transformed margins, not calibrated probabilities; fixed branch C=1, primal solver, no class weighting. Separate tuned SVM baseline remains.",
+  "smoke": false
+}

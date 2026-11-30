@@ -1,0 +1,56 @@
+split,method,compact_dimension,branch_dimension
+fold_00,Proposed framework,511.0,126528.0
+fold_00,Without MCDM,509.0,126528.0
+fold_00,TOPSIS only,510.0,126528.0
+fold_00,VIKOR only,510.0,126528.0
+fold_00,Structural LR score,510.0,126528.0
+fold_00,Structural LDA score,510.0,126528.0
+fold_00,Without engineered features,500.0,126528.0
+fold_00,With network features,531.0,126528.0
+fold_00,Network features without MCDM,529.0,126528.0
+fold_00,Class weighting (compact branch),511.0,126528.0
+fold_00,No balancing (compact branch),511.0,126528.0
+fold_01,Proposed framework,511.0,127568.0
+fold_01,Without MCDM,509.0,127568.0
+fold_01,TOPSIS only,510.0,127568.0
+fold_01,VIKOR only,510.0,127568.0
+fold_01,Structural LR score,510.0,127568.0
+fold_01,Structural LDA score,510.0,127568.0
+fold_01,Without engineered features,500.0,127568.0
+fold_01,With network features,531.0,127568.0
+fold_01,Network features without MCDM,529.0,127568.0
+fold_01,Class weighting (compact branch),511.0,127568.0
+fold_01,No balancing (compact branch),511.0,127568.0
+fold_02,Proposed framework,511.0,126817.0
+fold_02,Without MCDM,509.0,126817.0
+fold_02,TOPSIS only,510.0,126817.0
+fold_02,VIKOR only,510.0,126817.0
+fold_02,Structural LR score,510.0,126817.0
+fold_02,Structural LDA score,510.0,126817.0
+fold_02,Without engineered features,500.0,126817.0
+fold_02,With network features,531.0,126817.0
+fold_02,Network features without MCDM,529.0,126817.0
+fold_02,Class weighting (compact branch),511.0,126817.0
+fold_02,No balancing (compact branch),511.0,126817.0
+fold_03,Proposed framework,511.0,126473.0
+fold_03,Without MCDM,509.0,126473.0
+fold_03,TOPSIS only,510.0,126473.0
+fold_03,VIKOR only,510.0,126473.0
+fold_03,Structural LR score,510.0,126473.0
+fold_03,Structural LDA score,510.0,126473.0
+fold_03,Without engineered features,500.0,126473.0
+fold_03,With network features,531.0,126473.0
+fold_03,Network features without MCDM,529.0,126473.0
+fold_03,Class weighting (compact branch),511.0,126473.0
+fold_03,No balancing (compact branch),511.0,126473.0
+fold_04,Proposed framework,511.0,127746.0
+fold_04,Without MCDM,509.0,127746.0
+fold_04,TOPSIS only,510.0,127746.0
+fold_04,VIKOR only,510.0,127746.0
+fold_04,Structural LR score,510.0,127746.0
+fold_04,Structural LDA score,510.0,127746.0
+fold_04,Without engineered features,500.0,127746.0
+fold_04,With network features,531.0,127746.0
+fold_04,Network features without MCDM,529.0,127746.0
+fold_04,Class weighting (compact branch),511.0,127746.0
+fold_04,No balancing (compact branch),511.0,127746.0

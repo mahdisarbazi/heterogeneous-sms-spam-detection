@@ -1,0 +1,3 @@
+direction,n_train,target_before_overlap_exclusion,n_test,excluded
+ExAIS_to_UCI,3729,5157,5154,3
+UCI_to_ExAIS,5157,3729,3715,14

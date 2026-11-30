@@ -1,0 +1,9 @@
+kind,method,workers,repeat,n_train,n_test,raw_train_seconds,train_seconds,raw_test_seconds,transform_predict_seconds,total_seconds,test_e2e_seconds,throughput,peak_rss_mib,baseline_rss_mib,inference_repeat,p50_ms,p95_ms,p99_ms
+Single-message latency,Proposed framework,1,0,,50,,,,,,,,,,,98.9153003320098,103.97890987806022,104.8648321069777
+Single-message latency,Word–character LR,1,0,,50,,,,,,,,,,,2.9255994595587254,3.2349554356187578,3.3782988227903843
+Single-message latency,Word–character SVM (fixed),1,0,,50,,,,,,,,,,,2.7296002954244614,3.102260082960129,3.2556679751724
+Single-message latency,Conventional stacking,1,0,,50,,,,,,,,,,,87.03239960595965,101.1022252496332,103.03343066945672
+Single-message latency,Proposed framework,1,1,,50,,,,,,,,,,,80.53970010951161,104.77167507633568,105.92856096103787
+Single-message latency,Word–character LR,1,1,,50,,,,,,,,,,,2.4282499216496944,2.788365306332707,3.126212060451508
+Single-message latency,Word–character SVM (fixed),1,1,,50,,,,,,,,,,,2.8179995715618134,3.168030269443989,3.312110770493746
+Single-message latency,Conventional stacking,1,1,,50,,,,,,,,,,,80.05694998428226,103.61935538239776,104.29522192105652

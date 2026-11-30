@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "outer_folds": 5,
+  "stack_folds": 5,
+  "branch_tuning_folds": 3,
+  "similarity_threshold": 0.90,
+  "audit_thresholds": [0.85, 0.95],
+  "training_workers": [1,2,3,4,5,6,7,8],
+  "training_repeats": 2,
+  "inference_repeats": 3,
+  "single_message_samples": 50,
+  "bootstrap_repeats": 1000,
+  "group_permutation_repeats": 10000,
+  "threshold_fpr_targets": [0.01,0.02,0.05],
+  "false_positive_costs": [1,5,10],
+  "branch_C": [0.1,1.0,10.0],
+  "branch_class_weight": [null,"balanced"]
+}

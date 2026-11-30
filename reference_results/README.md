@@ -1,0 +1,9 @@
+# Completed reference experiment
+
+This directory is a curated, aggregate-only snapshot of the final independent, POS-enabled Windows experiment. The scientific source and both input-file checksums are recorded in `run_info.json`; `status.json` and `launcher_status.json` record completion. The optional cache was disabled (`reuse_status.json`); zero compact or baseline fit blocks were reused. The source files in the repository are byte-identical to the executed files. The local output checker was also rerun on the complete private archive, including the row-level predictions; see `docs/VALIDATION.md`.
+
+- `tables/`: all 27 numerical CSV tables, including unfavorable comparisons; `all_outer_metrics.csv` is the full aggregate table. F1 is spam-class F1; AUPRC is average precision.
+- `figures/`: all 16 PNGs and their PDF counterparts (plus two conceptual SVGs). The figure guide is in `docs/FIGURE_CAPTIONS.md`.
+- Other CSV/JSON files: aggregate fold metrics, data counts and overlap audits, effective estimator parameters, branch tuning, threshold calibration, benchmark records and run provenance. `timing.csv` and table 15 include a list of latency durations, not message contents or identifiers.
+
+No raw texts, sample-level predictions, row identifiers, message hashes or split manifests are distributed. Consequently, the public summary verification cannot recompute AUC/AP or paired tests from individual predictions; those can be regenerated with lawful access to the exact data and a full run. The full private archive remains with the authors. `reference_results/` is not an input directory for `src/report.py`; generate a local `results/` first. Values and figures are preserved from the completed experiment rather than re-estimated in the preparation environment. The source code can produce different exact values under different dependency versions or hardware, particularly timing.

@@ -1,0 +1,19 @@
+{
+  "raw_valid": 10553,
+  "conflict_groups_removed": 0,
+  "after_within_source_exact_dedup": 8927,
+  "similar_pairs": 6347,
+  "cross_source_similar_pairs": 16,
+  "groups": 8012,
+  "largest_group": 83,
+  "mixed_label_groups": 0,
+  "cross_source_groups": 2,
+  "threshold": 0.9,
+  "group_seconds": 9.090917100198567,
+  "within_source_conflicting_rows_removed": 187,
+  "grouping_uses_labels": false,
+  "grouping_before_label_filter": true,
+  "retained_rows": 8886,
+  "retained_groups": 7988,
+  "retained_mixed_label_groups": 24
+}

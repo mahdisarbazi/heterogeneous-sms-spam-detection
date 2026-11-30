@@ -1,0 +1,32 @@
+method,TN,FP,FN,TP
+Blending,6538,307,282,1759
+Class weighting (compact branch),6260,585,117,1924
+Conventional LR,6194,651,280,1761
+Conventional stacking,6494,351,365,1676
+Gaussian naive Bayes,4612,2233,138,1903
+Gradient boosting,6029,816,306,1735
+Hard voting,6378,467,245,1796
+K-nearest neighbors,4744,2101,225,1816
+Linear SVM,6534,311,507,1534
+Multilayer perceptron,6341,504,380,1661
+Network features without MCDM,6506,339,276,1765
+No balancing (compact branch),6510,335,268,1773
+Proposed framework,6507,338,271,1770
+Random forest,6378,467,346,1695
+Soft voting,6336,509,212,1829
+Stacking with sparse LR only,6501,344,287,1754
+Structural LDA score,6506,339,269,1772
+Structural LR score,6506,339,266,1775
+TOPSIS only,6506,339,274,1767
+VIKOR only,6504,341,267,1774
+With network features,6508,337,269,1772
+Without MCDM,6502,343,270,1771
+Without engineered features,6505,340,275,1766
+Word LR,6458,387,326,1715
+Word SVM,6555,290,395,1646
+Word TF-IDF + network RF,6545,300,634,1407
+Word TF-IDF RF,6555,290,537,1504
+Word TF-IDF RF + SVM voting,6552,293,504,1537
+Word–character LR,6537,308,309,1732
+Word–character SVM,6579,266,340,1701
+Word–character SVM (fixed),6579,266,340,1701
