@@ -1,0 +1,5 @@
+# Preserve the exact bytes of the archived research artifact across platforms.
+# Includes CRLF in original Windows launchers and CSV files.
+* -text
+*.png binary
+*.pdf binary

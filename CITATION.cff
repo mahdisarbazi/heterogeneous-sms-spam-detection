@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Heterogeneous SMS Spam Detection: Research Implementation"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Sarbazi
+    given-names: Mahdi
+  - family-names: Fathi
+    given-names: Mohammad
+  - family-names: Khamforoosh
+    given-names: Keyhan
+license: MIT
+keywords:
+  - SMS spam detection
+  - stacking
+  - word-character TF-IDF
+  - multicriteria decision making
+  - multicore evaluation
